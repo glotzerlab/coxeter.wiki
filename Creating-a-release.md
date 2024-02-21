@@ -16,12 +16,6 @@ A patch releases is a change that does not break backwards compatibility nor int
 
 A patch release should be created to release changes that fix critical issues such as security related issues, issues that are blocking for users including, but not limited to, any issues that prevent installation, may lead to data corruption, break workflows, are related to a major regression, or are otherwise time-sensitive.
 
-### Authors and contributors
-
-TO DO: Add 'CITATION.cff' file once coxeter paper is published.
-
-TO DO: Add 'Contributors.yaml' file. 
-
 ### Notes
 `bumpversion` is configured to _not_ make a tag. GitHub's release tool will make the tag when you click "Publish Release."
 
