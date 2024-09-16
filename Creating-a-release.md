@@ -30,7 +30,7 @@ A patch release should be created to release changes that fix critical issues su
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
 * [ ] Apply any last minute changes if needed.
-* [ ] Make PR for release and review and accept it after all tests pass.
+* [ ] Make PR for release, review, and merge it after all tests pass.
 * [ ] Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
 * [ ] Check that the [PyPI](https://pypi.org/project/coxeter/) package has been updated.
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/coxeter-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
