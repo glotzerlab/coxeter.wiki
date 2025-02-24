@@ -27,7 +27,7 @@ A patch release should be created to release changes that fix critical issues su
 * [ ] Update pre-commit hooks by running `pre-commit autoupdate`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge master into release branch.
-* [ ] Bump version with `bumpversion [patch|minor|major]` command.
+* [ ] Bump version with `bump-my-version bump [patch|minor|major]` command. [Reference here](https://github.com/callowayproject/bump-my-version)
 * [ ] Push release branch.
 * [ ] Apply any last minute changes if needed.
 * [ ] Make PR for release, review, and merge it after all tests pass.
